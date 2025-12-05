@@ -1,0 +1,146 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="app.html" class="nav-item">Dashboard</a>
+            <a href="diary.html" class="nav-item">Diary</a>
+            <a href="recipe.html" class="nav-item">Recipes</a>
+            <a href="resources.html" class="nav-item">Resources</a>
+            <a href="nutrition.html" class="nav-item active">Nutrition</a>
+            <a href="statistics.html" class="nav-item">Statistics</a>
+            <a href="settings.html" class="nav-item">Settings</a>
+            <a href="/api/logout" class="nav-item" id="logout-btn">Logout</a>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="nutrition-bg">
+            <h1>Nutrition Calculator</h1>
+            
+            <div class="glass-card">
+                <h2>Calculate Your Macros</h2>
+                <form id="macro-calculator">
+                    <div class="grid">
+                        <div>
+                            <label>Height</label>
+                            <div style="display: flex; gap: 10px; margin-bottom: 15px;">
+                                <div style="flex: 1;">
+                                    <label for="height-ft">Feet</label>
+                                    <input type="number" id="height-ft" name="height-ft" class="glass-input" min="1" max="8" required>
+                                </div>
+                                <div style="flex: 1;">
+                                    <label for="height-in">Inches</label>
+                                    <input type="number" id="height-in" name="height-in" class="glass-input" min="0" max="11" required>
+                                </div>
+                            </div>
+                            
+                            <label for="weight-lb">Weight (lbs)</label>
+                            <input type="number" id="weight-lb" name="weight-lb" class="glass-input"  required>
+                            
+                            <label for="age">Age</label>
+                            <input type="number" id="age" name="age" class="glass-input" required>
+                        </div>
+                        
+                        <div>
+                            <label for="gender">Gender</label>
+                            <select id="gender" name="gender" class="glass-input">
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                            </select>
+                            
+                            <label for="activity">Activity Level</label>
+                            <select id="activity" name="activity" class="glass-input">
+                                <option value="sedentary">Sedentary (little or no exercise)</option>
+                                <option value="light" selected>Light (exercise 1-3 days/week)</option>
+                                <option value="moderate">Moderate (exercise 3-5 days/week)</option>
+                                <option value="active">Active (exercise 6-7 days/week)</option>
+                                <option value="very">Very Active (hard exercise daily)</option>
+                            </select>
+                            
+                            <label for="goal">Health Goal</label>
+                            <select id="goal" name="goal" class="glass-input">
+                                <option value="lose">Weight Loss</option>
+                                <option value="maintain" selected>Maintain Weight</option>
+                                <option value="gain">Weight Gain</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="button" id="calculate-macros-btn">Calculate Macros</button>
+                </form>
+                
+                <div id="macro-results" class="macro-result">
+                    <h3>Your Recommended Daily Intake</h3>
+                    <div class="grid">
+                        <div>
+                            <p><strong>Calories:</strong> <span id="calories">2,450</span> kcal</p>
+                            <p><strong>Protein:</strong> <span id="protein">126</span> g</p>
+                            <p><strong>Carbs:</strong> <span id="carbs">276</span> g</p>
+                        </div>
+                        <div>
+                            <p><strong>Fat:</strong> <span id="fat">68</span> g</p>
+                            <p><strong>Fiber:</strong> <span id="fiber">34</span> g</p>
+                            <p><strong>Water:</strong> <span id="water">2,100</span> ml</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             
+            <h2>Recommended Diet Plans</h2>
+            
+            <div class="grid">
+                <div class="glass-card">
+                    <h3>Mediterranean Diet</h3>
+                    <span class="diet-type">Heart Healthy</span>
+                    <p>The Mediterranean diet is based on plant-based foods, fresh fruits and vegetables, whole grains, and healthy fats like olive oil. It moderates the amounts of fish, poultry, dairy, and red meat someone eats.</p>
+                    <p><strong>Benefits:</strong></p>
+                    <ul>
+                        <li>Reduces risk of heart disease</li>
+                        <li>Improves brain function</li>
+                        <li>Helps with weight management</li>
+                        <li>May reduce risk of certain cancers</li>
+                    </ul>
+                    <div class="recipe-card">
+                        <h4>Greek Salad</h4>
+                        <p><strong>Ingredients:</strong> Cucumber, tomatoes, red onion, olives, feta cheese, olive oil, lemon juice</p>
+                    </div>
+                    <div class="recipe-card">
+                        <h4>Grilled Fish with Herbs</h4>
+                        <p><strong>Ingredients:</strong> White fish, olive oil, lemon, fresh herbs, garlic</p>
+                    </div>
+                </div>
+                
+                <div class="glass-card">
+                    <h3>Blue Zones Diet</h3>
+                    <span class="diet-type">Longevity</span>
+                    <p>The diets of the longest living humans all over the world, the Blue Zones diet is based on plant foods, beans, whole grains, and limited animal products.</p>
+                    <p><strong>Key Benefits:</strong></p>
+                    <ul>
+                        <li>Promotes longevity</li>
+                        <li>Reduces inflammation</li>
+                        <li>Supports gut health</li>
+                        <li>Sustainable eating pattern</li>
+                    </ul>
+                    <div class="recipe-card">
+                        <h4>Ikarian Longevity Stew</h4>
+                        <p><strong>Ingredients:</strong> Black-eyed peas, olive oil, fennel, garlic, tomatoes, herbs</p>
+                    </div>
+                    <div class="recipe-card">
+                        <h4>Okinawan Sweet Potato Bowl</h4>
+                        <p><strong>Ingredients:</strong> Purple sweet potatoes, tofu, green vegetables, seaweed, miso</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/auth.js"></script>
+    <script src="js/nutrition.js"></script>
+</body>
+</html>

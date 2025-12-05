@@ -1,0 +1,94 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="app.html" class="nav-item">Dashboard</a>
+            <a href="diary.html" class="nav-item">Diary</a>
+            <a href="recipe.html" class="nav-item active">Recipes</a>
+            <a href="resources.html" class="nav-item">Resources</a>
+            <a href="nutrition.html" class="nav-item">Nutrition</a>
+            <a href="statistics.html" class="nav-item">Statistics</a>
+            <a href="settings.html" class="nav-item">Settings</a>
+            <a href="/api/logout" class="nav-item" id="logout-btn">Logout</a>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <h1>Recipes for You</h1>
+        <p id="user-profile-info">
+            Yes recipes specifically for you: 5'9", 154 lbs, Mediterranean diet
+        </p>
+        
+        <div class="recipe-filter">
+            <div class="recipe-filter-title">Filter Recipes:</div>
+            <div class="recipe-tags">
+                <div class="recipe-tag active" data-filter="all">All</div>
+                <div class="recipe-tag" data-filter="mediterranean">Mediterranean</div>
+                <div class="recipe-tag" data-filter="low-calorie">Low Calorie</div>
+                <div class="recipe-tag" data-filter="high-protein">High Protein</div>
+                <div class="recipe-tag" data-filter="vegetarian">Vegetarian</div>
+                <div class="recipe-tag" data-filter="vegan">Vegan</div>
+                <div class="recipe-tag" data-filter="pescatarian">Pescatarian</div>
+                <div class="recipe-tag" data-filter="inventory">Inventory</div>
+                <div class="recipe-tag" data-filter="quick">Quick Meals</div>
+                <div class="recipe-tag" data-filter="saved">Saved</div>
+            </div>
+            <div>
+                <input
+                    type="text"
+                    id="recipe-search"
+                    placeholder="Search recipes..."
+                    class="glass-input"
+                    style="margin-bottom: 0;"
+                />
+            </div>
+        </div>
+<div class="glass-card" id="ingredient-filter-card">
+    <h2>Filter by Ingredients</h2>
+    <p>
+        Enter ingredients make sure to separate with commas.
+    </p>
+
+    <label for="ingredient-filter">Ingredient list</label>
+    <input
+        type="text"
+        id="ingredient-filter"
+        class="glass-input"
+        placeholder="Example: chicken, rice, lemon"
+    />
+
+    <div style="margin-top: 1rem;">
+        <h3>Ingredients from your inventory</h3>
+        <p id="inventory-ingredient-list">
+            Loading inventory ingredients...
+        </p>
+        <button
+            type="button"
+            id="inventory-filter-btn"
+            class="secondary"
+        >
+            Add inventory ingredients to filter
+        </button>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.8;">
+            For a broader result use Chatgpt to get recipes closer to your ingredient list. 
+        </p>
+    </div>
+</div>
+        
+        <div class="grid-3" id="recipe-container">
+        </div>
+        <div
+          id="recipe-detail"
+          class="glass-card"
+          style="margin-top: 2rem; display: none;"
+        >
+        </div>
+    </div>
+<script src="js/recipes.js"></script>
+</body>
+</html>

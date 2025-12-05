@@ -1,0 +1,105 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="app.html" class="nav-item">Dashboard</a>
+            <a href="diary.html" class="nav-item">Diary</a>
+            <a href="recipe.html" class="nav-item">Recipes</a>
+            <a href="resources.html" class="nav-item active">Resources</a>
+            <a href="nutrition.html" class="nav-item">Nutrition</a>
+            <a href="statistics.html" class="nav-item">Statistics</a>
+            <a href="settings.html" class="nav-item">Settings</a>
+            <a href="/api/logout" class="nav-item" id="logout-btn">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Resources</h1>
+
+        <div class="grid">
+
+            <div>
+                <div class="glass-card">
+                    <h2>Grocery List</h2>
+
+                    <div class="mb-4">
+                        <input
+                            type="text"
+                            id="grocery-item"
+                            placeholder="Add new item..."
+                            class="glass-input"
+                        >
+                        <button type="button" id="add-grocery-btn">Add</button>
+                    </div>
+
+                    <h3>You're running out:</h3>
+                    <div id="low-stock-items"></div>
+
+                    <h3>Grocery List:</h3>
+                    <div id="grocery-list"></div>
+                </div>
+            </div>
+
+            <div>
+                <div class="glass-card">
+                    <h2>Food Storage Tips</h2>
+
+                    <div class="recipe-card">
+                        <h3>Extending Produce Life</h3>
+                        <p>Make food last longer</p>
+                        <ul>
+                            <li>Store tomatoes at room temperature, not in the fridge</li>
+                            <li>Keep potatoes and onions separate and in a cool, dark place</li>
+                            <li>Store herbs like cilantro in a jar near the window</li>
+                            <li>Keep berries dry and unwashed when put away</li>
+                        </ul>
+                        <button class="read-more-btn" data-topic="produce">Read More</button>
+                    </div>
+
+                    <div class="recipe-card">
+                        <h3>Freezing Guidelines</h3>
+                        <p>How long to freeze different foods</p>
+                        <ul>
+                            <li>Bread: 3 months</li>
+                            <li>Ground meat: 3–4 months</li>
+                            <li>Chicken pieces: 9 months</li>
+                            <li>Soups and stews: 2–3 months</li>
+                        </ul>
+                        <button class="read-more-btn" data-topic="freezing">Read More</button>
+                    </div>
+
+                    <div class="recipe-card">
+                        <h3>Understanding Expiration Dates</h3>
+                        <p>What does “best by,” “sell by,” and “use by” mean?</p>
+                        <button class="read-more-btn" data-topic="expiration">Read More</button>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h2>Downloadable Resources</h2>
+
+                    <div class="recipe-card">
+                        <h3>Weekly Meal Planner Template</h3>
+                        <p>PDF of a planner you're welcome.</p>
+                        <button class="download-btn" data-resource="meal-planner">Download PDF</button>
+                    </div>
+
+                    <div class="recipe-card">
+                        <h3>Food Storage Guide</h3>
+                        <p>Guide to store food better.</p>
+                        <button class="download-btn" data-resource="storage-guide">Download PDF</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/resources.js"></script>
+</body>
+</html>

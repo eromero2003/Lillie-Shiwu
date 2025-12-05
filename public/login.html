@@ -1,0 +1,61 @@
+<head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="auth-page">
+    <div class="auth-card">
+      <h1 class="auth-title">Lillie Shiwu</h1>
+      <p class="auth-subtitle">
+      Login to track your food waste. 
+      </p>
+
+      <form id="login-form" class="auth-form">
+        <div class="auth-field">
+          <label for="login-username" class="auth-label">Username</label>
+          <div class="auth-input-wrapper">
+            <input
+              id="login-username"
+              name="username"
+              type="text"
+              class="auth-input"
+              placeholder="Enter your username"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="auth-field">
+          <label for="login-password" class="auth-label">Password</label>
+          <div class="auth-input-wrapper">
+            <input
+              id="login-password"
+              name="password"
+              type="password"
+              class="auth-input"
+              placeholder="Enter your password"
+              required
+            />
+            <button
+              type="button"
+              class="password-toggle-btn"
+              data-password-toggle="login-password"
+            >
+              Show
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="auth-primary-btn">Log In</button>
+        <p id="login-error" class="auth-error"></p>
+      </form>
+
+      <p class="auth-footer">
+        New here?
+        <a href="register.html">Create an account</a>
+      </p>
+    </div>
+
+    <script src="js/auth.js"></script>
+  </body>
+</html>

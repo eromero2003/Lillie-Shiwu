@@ -1,0 +1,93 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistics</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="app.html" class="nav-item">Dashboard</a>
+            <a href="diary.html" class="nav-item">Diary</a>
+            <a href="recipe.html" class="nav-item">Recipes</a>
+            <a href="resources.html" class="nav-item">Resources</a>
+            <a href="nutrition.html" class="nav-item">Nutrition</a>
+            <a href="statistics.html" class="nav-item active">Statistics</a>
+            <a href="settings.html" class="nav-item">Settings</a>
+            <a href="/api/logout" class="nav-item" id="logout-btn">Logout</a>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <h1>Food Waste Stats</h1>
+        
+        <div class="grid-3">
+            <div class="glass-card stat-card">
+                <div class="stat-label">Monthly Waste</div>
+                <div class="stat-value" id="monthly-waste">5 lbs</div>
+                <div class="stat-change positive" id="waste-change">↓ 15% from last week</div>
+            </div>
+            
+            <div class="glass-card stat-card">
+                <div class="stat-label">Money Saved</div>
+                <div class="stat-value" id="money-saved">$12.50</div>
+                <div class="stat-change positive" id="money-change">↑ 12% from last week</div>
+            </div>
+            
+            <div class="glass-card stat-card">
+                <div class="stat-label">Impact on Enviornment</div>
+                <div class="stat-value" id="env-impact">12 lbs CO₂</div>
+                <div class="stat-change positive" id="env-change">↓ 10% from last week</div>
+            </div>
+        </div>
+        
+        <div class="grid">
+            <div class="glass-card">
+                <h2>Most used</h2>
+                <div class="chart-placeholder" id="most-used-chart">
+                    <p>Bar Chart</p>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <h2>Most Thrown</h2>
+                <div class="chart-placeholder" id="most-wasted-chart">
+                    <p>Bar Chart</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="grid">
+            <div class="glass-card">
+                <h2>Waste Trends</h2>
+                <div class="chart-placeholder" id="waste-trend-chart">
+                    <p>Line Chart</p>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <h2>Waste Reasons</h2>
+                <div class="chart-placeholder" id="waste-reasons-chart">
+                    <p>Pie Chart</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="glass-card">
+            <h2>Detailed Analysis</h2>
+            <p>Top categories:</p>
+            <ol>
+                <li><strong>Produce (35%)</strong> - Buy less vegtables in bulk</li>
+                <li><strong>Dairy (22%)</strong> - Organic is good but freeze what you cant finish and look at the date</li>
+                <li><strong>Leftovers (18%)</strong> - Freeze your leftovers can be used as a snack</li>
+                <li><strong>Bread (15%)</strong> - Freeze and heat up for 10 seconds good as new</li>
+                <li><strong>Other (10%)</strong> - If it gets lost in the back of the fridge make a list of what you have</li>
+            </ol>
+            
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/statistics.js"></script>
+</body>
+</html>

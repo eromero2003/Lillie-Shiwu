@@ -1,0 +1,73 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diary</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="app.html" class="nav-item">Dashboard</a>
+      <a href="diary.html" class="nav-item active">Diary</a>
+      <a href="recipe.html" class="nav-item">Recipes</a>
+      <a href="resources.html" class="nav-item">Resources</a>
+      <a href="nutrition.html" class="nav-item">Nutrition</a>
+      <a href="statistics.html" class="nav-item">Statistics</a>
+      <a href="settings.html" class="nav-item">Settings</a>
+      <a href="/api/logout" class="nav-item" id="logout-btn">Logout</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Food Waste Diary</h1>
+
+    <div class="grid">
+      <div>
+        <div class="glass-card">
+          <h2>Add Entry</h2>
+          <form id="waste-entry-form">
+            <label for="waste-item">Item Name</label>
+            <input
+              type="text"
+              id="waste-item"
+              name="waste-item"
+              class="glass-input"
+              required
+            />
+
+            <label for="waste-quantity">Quantity (oz)</label>
+            <input
+              type="number"
+              id="waste-quantity"
+              name="waste-quantity"
+              step="0.1"
+              class="glass-input"
+              required
+            />
+
+            <label for="waste-reason">Reason for Throwing Away</label>
+            <textarea
+              id="waste-reason"
+              name="waste-reason"
+              class="glass-input"
+              rows="4"
+              required
+            ></textarea>
+
+            <button type="submit">Add Entry</button>
+          </form>
+        </div>
+      </div>
+
+      <div>
+        <div class="glass-card" id="recent-entries-card">
+          <h2>Recent Entries</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/diary.js"></script>
+</body>
+</html>

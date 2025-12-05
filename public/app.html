@@ -1,0 +1,113 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="app.html" class="nav-item active">Dashboard</a>
+            <a href="diary.html" class="nav-item">Diary</a>
+            <a href="recipe.html" class="nav-item">Recipes</a>
+            <a href="resources.html" class="nav-item">Resources</a>
+            <a href="nutrition.html" class="nav-item">Nutrition</a>
+            <a href="statistics.html" class="nav-item">Statistics</a>
+            <a href="settings.html" class="nav-item">Settings</a>
+            <a href="/api/logout" id="logout-btn" class="nav-item">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="dashboard-header">
+            <div class="user-info">
+                <div class="user-avatar">U</div>
+                <div>
+                    <h2>Welcome, <span id="user-name">User</span></h2>
+                    <p id="user-stats"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div>
+                <div class="glass-card">
+                    <h2>Add Food Item</h2>
+                    <form id="add-item-form">
+                        <label>Item Name</label>
+                        <input type="text" id="item-name" class="glass-input" required>
+
+                        <label>Quantity (oz)</label>
+                        <input type="number" id="quantity" class="glass-input" min="0" step="0.1" required>
+
+                        <label>Expiration Date</label>
+                        <input type="date" id="expiration-date" class="glass-input" required>
+
+                        <label>Nutrition Info (optional)</label>
+                        <textarea id="nutrition-info" class="glass-input"></textarea>
+
+                        <button type="submit" class="primary-btn">Add Item</button>
+                    </form>
+                </div>
+
+<div class="glass-card">
+  <h2>Foods I Ate Today</h2>
+  <form id="before-meal-form" enctype="multipart/form-data">
+    <h3>Before Meal</h3>
+    <label for="before-photo">Upload meal photo (before eating)</label>
+    <input
+      type="file"
+      id="before-photo"
+      name="photo"
+      accept="image/*"
+      class="glass-input"
+    />
+    <button type="submit" class="primary-btn">Save Before Photo</button>
+  </form>
+
+  <form id="after-meal-form" enctype="multipart/form-data" style="margin-top: 1rem;">
+    <h3>After Meal</h3>
+    <label for="after-photo">Upload plate photo (after eating)</label>
+    <input
+      type="file"
+      id="after-photo"
+      name="photo"
+      accept="image/*"
+      class="glass-input"
+    />
+    <button type="submit" class="primary-btn">Save After Photo</button>
+  </form>
+
+  <div id="meal-analysis-result" class="meal-analysis-result"></div>
+
+  <h3 style="margin-top: 1rem;">Meals Log</h3>
+  <div id="meal-analysis-log"></div>
+</div>
+</div>
+
+            <div>
+                <div class="glass-card">
+                    <h2>Expiration Alerts</h2>
+                    <div id="expiration-alerts"></div>
+                </div>
+
+                <div class="glass-card">
+                    <h2>Your Food Inventory</h2>
+                    <ul id="inventory-list"></ul>
+                </div>
+
+                <div class="glass-card">
+                    <h2>Recommended Recipes</h2>
+                    <div id="recommended-recipes"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/nutrition.js"></script>
+    <script src="js/inventory.js"></script>
+    <script src="js/mealAnalyzer.js"></script>
+</body>
+</html>
